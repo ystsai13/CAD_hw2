@@ -1,0 +1,2 @@
+Longest delay = 1.002653, the path is: N7641 -> n16693 -> n22896 -> n28205 -> n40503 -> N52280 
+Shortest delay = 0.044412, the path is: N9035 -> N17393 

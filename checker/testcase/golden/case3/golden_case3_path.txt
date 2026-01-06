@@ -1,0 +1,2 @@
+Longest delay = 0.204420, the path is: IN4 -> n10 -> n12 -> OUT1 
+Shortest delay = 0.191334, the path is: IN4 -> n10 -> net8 -> OUT2 

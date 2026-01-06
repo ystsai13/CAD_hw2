@@ -1,0 +1,2 @@
+rm -rf obj sta *.txt
+g++ -g -Wall -I ./inc -std=c++11 -DPRINTTIME=true -DNDEBUG  -flto -funroll-loops -finline-functions -O3 -ffast-math main.cpp -o sta
